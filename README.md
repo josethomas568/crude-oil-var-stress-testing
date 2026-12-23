@@ -71,7 +71,7 @@ output/
   Crude_Market_Risk_Report.xlsx
   01_prices.png  02_pnl_distribution.png  03_backtest.png  04_stress.png
   var_summary.csv  backtest_summary.csv  backtest_by_year.csv  backtest_daily.csv
-  stress_results.csv  mtm_pnl.csv  summary.json  report.txt
+  stress_results.csv  mtm_pnl.csv  summary.json
 ```
 
 ### Excel workbook
